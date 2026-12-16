@@ -164,8 +164,9 @@ installierte Server aktualisieren sich im Browser unter **Admin → Update**.
 
 ## Kopplung mit simplyDMS (optional, ab 0.3.26)
 
-Wer simplyDMS einsetzt, trägt unter *Einstellungen → simplyDMS* Adresse, API-Schlüssel und den Fingerabdruck des
-DMS-Zertifikats ein. Dann:
+Wer simplyDMS einsetzt, erzeugt dort unter *Admin → Programme* einen **Kopplungscode** (ab 0.3.27) und fügt ihn unter
+*Einstellungen → simplyDMS* ein – oder trägt Adresse, API-Schlüssel und Fingerabdruck des DMS-Zertifikats von Hand ein.
+simplyDMS kann den Reifenmanager auch direkt auf seinem Server installieren, dann ist er schon gekoppelt. Dann:
 
 - **Einlagern:** *Kunde aus simplyDMS* – Kennzeichen eingeben, Kunde, Telefon und Fahrzeug werden übernommen.
 - Beim **Einlagern** und **Reifenwechsel** lässt sich ein offener DMS-Auftrag des Fahrzeugs wählen; Einlagerung bzw.
