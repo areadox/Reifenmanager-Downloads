@@ -162,6 +162,17 @@ installierte Server aktualisieren sich im Browser unter **Admin → Update**.
 - **Änderungsverlauf** (was wann **von wem** geändert wurde, filterbar nach Benutzer) und **tägliche automatische Sicherung**
 - Update-Hinweis im Programm mit Installation per Klick
 
+## Kopplung mit simplyDMS (optional, ab 0.3.26)
+
+Wer simplyDMS einsetzt, trägt unter *Einstellungen → simplyDMS* Adresse, API-Schlüssel und den Fingerabdruck des
+DMS-Zertifikats ein. Dann:
+
+- **Einlagern:** *Kunde aus simplyDMS* – Kennzeichen eingeben, Kunde, Telefon und Fahrzeug werden übernommen.
+- Beim **Einlagern** und **Reifenwechsel** lässt sich ein offener DMS-Auftrag des Fahrzeugs wählen; Einlagerung bzw.
+  Wechsel gehen dann als Position an diesen Auftrag (mit hinterlegter Artikel-/Arbeitswertnummer zum Preis aus dem DMS).
+
+Ohne diese Einstellung arbeitet der Reifenmanager wie bisher allein.
+
 ## Community-Version und Firmenlizenz
 
 - **Community-Version:** kostenlos, bis zu **100 Lagerplätze**.
