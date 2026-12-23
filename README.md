@@ -174,6 +174,8 @@ läuft dann ganz über simplyDMS) und lässt sich von dort **aktualisieren** (so
 - **Einlagern:** *Kunde aus simplyDMS* – Kennzeichen eingeben, Kunde, Telefon und Fahrzeug werden übernommen.
 - Beim **Einlagern** und **Reifenwechsel** lässt sich ein offener DMS-Auftrag des Fahrzeugs wählen; Einlagerung bzw.
   Wechsel gehen dann als Position an diesen Auftrag (mit hinterlegter Artikel-/Arbeitswertnummer zum Preis aus dem DMS).
+- **Vorhandene Daten übergeben** (ab 0.3.29): Kunden und Fahrzeuge der eingelagerten Reifensätze mit einem Klick an
+  simplyDMS schicken (*Einstellungen → simplyDMS*) – dort wird nur ergänzt, nichts doppelt angelegt.
 
 Ohne diese Einstellung arbeitet der Reifenmanager wie bisher allein.
 
