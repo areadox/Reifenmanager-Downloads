@@ -168,7 +168,8 @@ Wer simplyDMS einsetzt, erzeugt dort unter *Admin → Programme* einen **Kopplun
 *Einstellungen → simplyDMS* ein – oder trägt Adresse, API-Schlüssel und Fingerabdruck des DMS-Zertifikats von Hand ein.
 simplyDMS kann den Reifenmanager auch direkt auf seinem Server installieren, dann ist er schon gekoppelt. Gekoppelt
 übernimmt der Reifenmanager die **Benutzer aus simplyDMS** (Anmeldung mit dem simplyDMS-Passwort, lokale Benutzer und
-Hauptzugang bleiben als Notzugang) und lässt sich von dort **aktualisieren** (sofort oder nachts automatisch). Dann:
+Hauptzugang bleiben als Notzugang; die Benutzerverwaltung samt Namen, Personalnummer, Telefon und E-Mail
+läuft dann ganz über simplyDMS) und lässt sich von dort **aktualisieren** (sofort oder nachts automatisch). Dann:
 
 - **Einlagern:** *Kunde aus simplyDMS* – Kennzeichen eingeben, Kunde, Telefon und Fahrzeug werden übernommen.
 - Beim **Einlagern** und **Reifenwechsel** lässt sich ein offener DMS-Auftrag des Fahrzeugs wählen; Einlagerung bzw.
