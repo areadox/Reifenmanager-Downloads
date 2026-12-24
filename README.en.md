@@ -1,5 +1,7 @@
 # Reifenmanager (tyre manager)
 
+[🇩🇪 Deutsch](README.md) · 🇬🇧 English
+
 Manages customers' wheel sets in a tyre hotel: storage places, tyre data, summer and winter tyres, tyre changes,
 appointment planner and printable storage receipts – as a program for Windows and Linux with a web interface that can be
 reached across the whole company network.
