@@ -1,5 +1,7 @@
 # Reifenmanager
 
+🇩🇪 Deutsch · [🇬🇧 English](README.en.md)
+
 Verwaltung von Kundenreifensätzen im Reifenhotel: Lagerplätze, Reifendaten, Sommer- und Winterreifen, Reifenwechsel,
 Terminplaner und Einlagerungsbescheid zum Drucken – als Programm für Windows und Linux mit Weboberfläche, die im ganzen
 Firmennetzwerk erreichbar ist.
